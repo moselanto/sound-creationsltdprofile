@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.19.0 - 10 Dec 2026
+- Owner request: Acoustics & engineering (page 6) intro paragraph removed ("Too little treatment leaves a room echoey; the wrong type makes it sound dull..."). The heading now stands alone above the five-step process strip; the rest of the page is unchanged and checked for balance.
+- PDF, page 06 SVG, illustrator/ PDF and the team share package rebuilt.
+
 ## 1.18.0 - 10 Dec 2026
 - Owner request: Professional audio (page 5) photo replaced with the client-supplied K1 Club House photo (`assets/img/projects/k1-clubhouse.jpg`, framed on the dB Technologies loudspeaker). Photo caption now reads "K1 Club House - Audio system with dB Technologies loudspeakers". Old `pro-audio.jpg` removed (assets and illustrator/images); top gradient added so the white logo stays readable over the photo.
 - Removed the intro paragraph ("Powerful, intelligible and reliable sound systems...") and the "Case in point - Parklands Baptist Church" panel with its stats.
