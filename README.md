@@ -1,13 +1,13 @@
 # Sound Creations Ltd Company Profile
 
-Company profile for **Sound Creations Ltd** (https://soundcreationsltd.com), built by Pimofy Digital. Current version: **1.19.0** (see `CHANGELOG.md`).
+Company profile for **Sound Creations Ltd** (https://soundcreationsltd.com), built by Pimofy Digital. Current version: **1.20.0** (see `CHANGELOG.md`).
 
 One source, two outputs:
 - **Web profile:** `index.html` (responsive; works on GitHub Pages or any static host).
 - **Printable PDF (A4 landscape, 297 x 210 mm, 19 pages):** `dist/Sound-Creations-Company-Profile.pdf`, generated from the same `index.html` with print CSS.
 
 ## Pages
-1 Cover - 2 Contents - 3 Our journey - 4 How we work - 5 Professional audio - 6 Acoustics & engineering - 7 Projects showcase - 8-15 Featured projects (West Nairobi School, RPF Rubavu Multipurpose Hall, Sarit Expo Centre, Parklands Baptist Church, PCEA Kahawa Farmers Church, CITAM Buruburu, Playza Prestige Plaza, COVO NBO) - 16 Other completed projects - 17 Brands & partners (15 brands) - 18 Regional reach - 19 Contact.
+1 Cover - 2 Contents - 3 Our journey - 4 How we work - 5 Professional audio - 6 Acoustics & engineering - 7 Projects showcase - 8-14 Featured projects (West Nairobi School, RPF Rubavu Multipurpose Hall, Sarit Expo Centre, PCEA Kahawa Farmers Church, CITAM Buruburu, Playza Prestige Plaza, COVO NBO) - 15 Other completed projects - 16 Brands & partners (15 brands) - 17 Regional reach - 18 Contact.
 
 ## Structure
 | Path | What |

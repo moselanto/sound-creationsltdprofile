@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.20.0 - 10 Dec 2026
+- Owner request: the small inset photos removed from every featured project page; each page now keeps only its large main photo. Unused inset images removed (wns-2, sarit-2, pcea-kahawa-2, playza-2) from assets and illustrator/images.
+- Owner request: Parklands Baptist Church featured project (former page 11) removed entirely, with its photos (parklands-1, parklands-2).
+- Featured projects renumbered 01-07 (labels now "0N / 07", progress dots, chips) in this order: West Nairobi School, RPF Rubavu Multipurpose Hall, Sarit Expo Centre, PCEA Kahawa Farmers Church, CITAM Buruburu, Playza Prestige Plaza, COVO NBO. Projects showcase list (page 7) and its page references updated.
+- Profile is now 18 pages: featured projects pages 8-14, Other completed projects 15, Brands & partners 16, Regional reach 17, Contact 18. Footers, Contents page ("Seven featured projects", 07-14, 15, 16, 17-18), README, team note and FACTS-NEEDED page numbers updated.
+- PDF, all page SVGs (renumbered), illustrator/ PDF and the team share package rebuilt.
+
 ## 1.19.0 - 10 Dec 2026
 - Owner request: Acoustics & engineering (page 6) intro paragraph removed ("Too little treatment leaves a room echoey; the wrong type makes it sound dull..."). The heading now stands alone above the five-step process strip; the rest of the page is unchanged and checked for balance.
 - PDF, page 06 SVG, illustrator/ PDF and the team share package rebuilt.
