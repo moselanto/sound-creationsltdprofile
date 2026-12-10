@@ -39,7 +39,7 @@ TIPS
     acceptably but supplying the original camera files will make print sharper (see list below).
 
 PHOTOS UNDER 150 PPI AT PRINTED SIZE (replace with originals if available)
-  Cover (cover.jpg), Contents (contents.jpg), Professional audio (pro-audio.jpg),
+  Cover (cover.jpg), Contents (contents.jpg), Professional audio (k1-clubhouse.jpg, about 130 ppi),
   Projects showcase (showcase.jpg), Completed projects (contents.jpg),
   Featured project photos for West Nairobi School, RPF Rubavu, Sarit Expo Centre,
   Parklands Baptist Church (from the original PDF) and PCEA, Playza, COVO (from the website).
