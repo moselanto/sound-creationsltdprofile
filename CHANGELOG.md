@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.17.0 - 10 Dec 2026
+- Owner request: How we work (page 4) simplified. Removed the intro line ("One partner across the full project life cycle...") and the five-step process strip (01 Consult, 02 Design, 03 Distribute, 04 Integrate, 05 Support). The page now keeps the "A proven process. A better result." heading and the four What we deliver cards.
+- What we deliver cards enlarged to fill the page: taller photos, larger headings and body text, equal-height text panels so the red rules line up; phone and tablet layouts keep fixed photo heights.
+- docs/FACTS-NEEDED.md page numbers corrected (Brands page 17, Regional reach page 18).
+- PDF, page 04 SVG, illustrator/ PDF and the team share package rebuilt.
+
 ## 1.16.2 - 24 Nov 2026
 - `illustrator/README-Illustrator.txt`: now says the print PDF is at the top level of the team zip (`Sound-Creations-Company-Profile-2026.pdf`), not inside the Illustrator-Editable folder. Team package rebuilt.
 

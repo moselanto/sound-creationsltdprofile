@@ -195,6 +195,13 @@ a{color:inherit;text-decoration:none}
 .sv-b{padding:3.5mm 4mm 4.5mm;border-top:2px solid var(--r)}
 .sv h3{font-size:10pt;margin-bottom:1.5mm}
 .sv p{font-size:7.3pt;color:var(--g);margin:0;line-height:1.5}
+#process .svrow{top:62mm}
+#process .sv{display:flex;flex-direction:column;height:100%}
+#process .svgrid{height:calc(100% - 9mm)}
+#process .sv-img{height:auto;flex:1}
+#process .sv-b{flex:none;height:38mm;padding:4.5mm 5mm 5mm}
+#process .sv h3{font-size:11.5pt;margin-bottom:2mm}
+#process .sv p{font-size:8pt;line-height:1.55}
 
 /* 07 solutions */
 .sol{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:6mm}
@@ -615,3 +622,5 @@ a{color:inherit;text-decoration:none}
 /* v1.16: client-supplied CITAM Buruburu photo (wide panorama), framed on the stage */
 #fp6 .fx-img>img{object-position:52% center}
 #fp6 .fx-inset img{object-position:30% center}
+@media screen and (max-width:1160px){#process .svgrid{height:auto}#process .sv{height:auto}#process .sv-img{flex:none;height:46vw}#process .sv-b{height:auto}}
+@media screen and (max-width:760px){#process .sv-img{height:62vw}}
