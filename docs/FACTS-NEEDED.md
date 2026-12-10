@@ -6,7 +6,7 @@ The profile (v1.0) has no visible placeholders. These items are still worth conf
 - [ ] Brand logos are the same files used in the VTECH profile (originally from soundcreationsltd.com). Optional: replace with official logo files.
 
 ## Regional reach (page 17)
-- [ ] Confirm Tanzania is distribution only (no office) and whether to keep it on the map.
+- [x] Tanzania removed from the map and the profile at the owner's request (v1.22.0).
 
 ## Optional additions
 - [ ] Registered business details (registration number, KRA PIN)

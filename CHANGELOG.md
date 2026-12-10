@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.22.0 - 10 Dec 2026
+- Owner request: Brands & partners (page 16) intro paragraph removed ("Certified authorised dealer for a portfolio of 15 leading global brands..."). The heading now stands alone above the brand groups.
+- Owner request: Tanzania removed. Regional reach (page 17) map no longer shows the Dar es Salaam pin, and the "Distribution market" legend item is gone (legend: Head office, Office). For consistency, the Brands & partners distribution footprint now reads "Offices in Kenya, Rwanda and DRC Congo." AGENTS.md and FACTS-NEEDED updated.
+- PDF, page 16 and 17 SVGs, illustrator/ PDF and the team share package rebuilt.
+
 ## 1.21.0 - 10 Dec 2026
 - Owner request: Acoustics & engineering (page 6), second On site photo replaced with the client-supplied Radix Conference Hall photo (`assets/img/projects/radix-conference-hall.jpg`, 1600 x 1200 px, acoustic ceiling treatment). Caption changed from "Treated & verified" to "Radix Conference Hall - Acoustics". Old `acoustics-hall.jpg` removed from assets and illustrator/images.
 - PDF, page 06 SVG, illustrator/ PDF and images, and the team share package rebuilt.
