@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.21.0 - 10 Dec 2026
+- Owner request: Acoustics & engineering (page 6), second On site photo replaced with the client-supplied Radix Conference Hall photo (`assets/img/projects/radix-conference-hall.jpg`, 1600 x 1200 px, acoustic ceiling treatment). Caption changed from "Treated & verified" to "Radix Conference Hall - Acoustics". Old `acoustics-hall.jpg` removed from assets and illustrator/images.
+- PDF, page 06 SVG, illustrator/ PDF and images, and the team share package rebuilt.
+
 ## 1.20.0 - 10 Dec 2026
 - Owner request: the small inset photos removed from every featured project page; each page now keeps only its large main photo. Unused inset images removed (wns-2, sarit-2, pcea-kahawa-2, playza-2) from assets and illustrator/images.
 - Owner request: Parklands Baptist Church featured project (former page 11) removed entirely, with its photos (parklands-1, parklands-2).
